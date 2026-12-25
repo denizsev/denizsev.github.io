@@ -75,6 +75,8 @@ h3 { font-size: 21px; line-height: 1.25; margin-bottom: 6px; }
 .tags { font: 400 13px/1.5 var(--mono) !important; color: var(--muted); }
 .actions { margin-top: auto; padding-top: 6px; display: flex; gap: 18px; font-size: 15px !important; font-weight: 600; }
 
+.actions span { color: var(--muted); font-weight: 400; font-size: 14px; }
+
 .project--wide { flex-direction: row; margin-bottom: 20px; }
 .project--wide .shot { flex: 1.35; border-bottom: 0; border-right: 1px solid var(--line); }
 .project--wide .shot img { aspect-ratio: auto; height: 100%; object-position: center; }
