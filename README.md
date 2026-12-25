@@ -1,6 +1,6 @@
 # denizsev.github.io
 
-Personal site of Deniz Sevinc: CS student at Uni Bremen · building web apps that work offline. It lists projects, open source contributions, this semester's courses and languages.
+Personal site of Deniz Sevinc: CS student @ Uni Bremen · building web apps that work offline. It lists projects, open source contributions, this semester's courses and languages.
 
 **Live:** https://denizsev.github.io/
 
